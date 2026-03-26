@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cadastrar Doador</title>
+
+<link rel="stylesheet" href="../css/styles.css">
+
+</head>
+
+<body>
+
+<div id="header"></div>
+
+<main class="cadastro">
+
+<h1>Cadastro de Doador</h1>
+
+<p>Preencha os dados abaixo para se cadastrar como doador.</p>
+
+<form class="form-cadastro" id="formCadastro">
+
+<label for="nome">Nome completo</label>
+<input type="text" id="nome" name="nome" required>
+
+
+<label for="idade">Idade</label>
+<input type="number" id="idade" name="idade" required>
+
+
+<label for="tipo">Tipo sanguíneo</label>
+<select id="tipo" name="tipo">
+
+<option value="">Selecione</option>
+<option>A+</option>
+<option>A-</option>
+<option>B+</option>
+<option>B-</option>
+<option>AB+</option>
+<option>AB-</option>
+<option>O+</option>
+<option>O-</option>
+
+</select>
+
+
+<label for="telefone">Telefone</label>
+<input type="tel" id="telefone" name="telefone">
+
+
+<label for="email">Email</label>
+<input type="email" id="email" name="email">
+
+<button type="submit" class="btn-doar">
+Cadastrar
+</button>
+
+</form>
+
+</main>
+
+<div id="footer"></div>
+
+<script src="../js/carregarComponents.js"></script>
+<script src="../js/cadastro.js"></script>
+
+</body>
+</html>
