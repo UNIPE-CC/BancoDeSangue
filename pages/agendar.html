@@ -3,7 +3,9 @@
 
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Agendar Doação</title>
+
 <link rel="stylesheet" href="../css/styles.css">
 </head>
 
@@ -11,16 +13,55 @@
 
 <div id="header"></div>
 
-<main>
+<main class="agendamento">
 
-    <h1>Agendar Doação</h1>
-    
-    <p>Aqui o usuário poderá escolher data e local para doar sangue.</p>
+<h1>Agendar Doação de Sangue</h1>
+
+<p>Escolha o local, data e horário para realizar sua doação.</p>
+
+<form id="formAgendar" class="form-agendar">
+
+<label>Hemocentro</label>
+<select required>
+<option value="">Selecione</option>
+<option>Hemocentro Recife</option>
+<option>Hospital Português</option>
+<option>Hospital das Clínicas</option>
+</select>
+
+<label>Tipo sanguíneo</label>
+<select required>
+
+<option value="">Selecione</option>
+<option>A+</option>
+<option>A-</option>
+<option>B+</option>
+<option>B-</option>
+<option>AB+</option>
+<option>AB-</option>
+<option>O+</option>
+<option>O-</option>
+
+</select>
+
+<label>Data da doação</label>
+<input type="date" required>
+
+<label>Horário</label>
+<input type="time" required>
+
+<button type="submit" class="btn-doar">
+Confirmar Agendamento
+</button>
+
+</form>
+
 </main>
 
 <div id="footer"></div>
 
 <script src="../js/carregarComponents.js"></script>
+<script src="../js/agendamento.js"></script>
 
 </body>
-</html> 
+</html>

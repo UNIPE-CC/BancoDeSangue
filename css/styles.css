@@ -245,3 +245,24 @@ border-radius:5px;
 margin-top:10px;
 cursor:pointer;
 }
+
+/* Agendamento */
+.agendamento{
+max-width:600px;
+margin:auto;
+padding:40px;
+}
+
+.form-agendar{
+display:flex;
+flex-direction:column;
+gap:12px;
+margin-top:20px;
+}
+
+.form-agendar input,
+.form-agendar select{
+padding:10px;
+border:1px solid #ccc;
+border-radius:6px;
+}
